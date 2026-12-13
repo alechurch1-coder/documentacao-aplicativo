@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projeto pessoal - Aplicativo de música</title>
+  <title>Projeto pessoal - Aplicativo de Música</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -20,7 +20,28 @@
       padding: 32px;
       border-radius: 12px;
     }
-    a { color: #0969da; }
+    a {
+      color: #0969da;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .documento {
+      display: block;
+      padding: 12px 16px;
+      margin: 12px 0;
+      background: #f4f6f8;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e7eb;
+      color: #667085;
+      font-size: 14px;
+    }
   </style>
 </head>
 <body>
@@ -35,14 +56,34 @@
       utilizando a YouTube Data API.
     </p>
 
-    <p>O projeto está atualmente em desenvolvimento e testes privados.</p>
+    <p>
+      O projeto está atualmente em desenvolvimento e testes privados.
+      Seu objetivo é proporcionar uma experiência interativa
+      de karaokê presencial.
+    </p>
 
     <h2>Contato</h2>
     <p>Desenvolvedor independente: Alexandre Aquino de Melo.</p>
+    <p>
+      E-mail:
+      <a href="mailto:alechurch1@gmail.com">alechurch1@gmail.com</a>
+    </p>
 
     <h2>Documentação</h2>
-    <p>Política de Privacidade e Termos de Uso serão disponibilizados
-    nesta página antes da abertura ao público.</p>
+    <p>Consulte os documentos relacionados ao funcionamento do projeto:</p>
+
+    <a class="documento" href="privacidade.html">
+      Política de Privacidade
+    </a>
+
+    <a class="documento" href="termos.html">
+      Termos de Uso
+    </a>
+
+    <footer>
+      <p>Aplicativo de Música — Projeto independente.</p>
+      <p>Última atualização: 13 de dezembro de 2026.</p>
+    </footer>
   </main>
 </body>
 </html>
