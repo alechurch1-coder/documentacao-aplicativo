@@ -1,1 +1,140 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade - Aplicativo de Música</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0b0b1a;
+  --card: #17172e;
+  --text: #f6f6ff;
+  --muted: #a3a5cc;
+  --accent: #38bdf8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: radial-gradient(900px 500px at 10% 0%, #312e8155, transparent), var(--bg);
+  color: var(--text);
+  font: 16px/1.7 system-ui, sans-serif;
+}
+main {
+  max-width: 850px;
+  margin: auto;
+}
+header, article {
+  background: var(--card);
+  border: 1px solid #ffffff20;
+  border-radius: 18px;
+  padding: 26px;
+  margin-bottom: 18px;
+}
+h1 { line-height: 1.25; }
+h2 {
+  color: var(--accent);
+  font-size: 20px;
+  margin-top: 30px;
+}
+p, li { color: #e3e3f5; }
+small, .muted { color: var(--muted); }
+a { color: var(--accent); overflow-wrap: anywhere; }
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 20px;
+  font-size: 13px;
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Política de Privacidade</h1>
+  <p>Aplicativo de Música</p>
+  <small>Última atualização: 13/12/2026</small>
+</header>
+
+<article>
+<h2>1. Sobre o aplicativo</h2>
+<p>O Aplicativo de Música é um projeto independente, desenvolvido para organizar atividades presenciais de karaokê.</p>
+<p>O aplicativo funciona em um computador que atua como servidor local. Os participantes acessam a interface de convidados por meio de um QR Code, utilizando dispositivos conectados à mesma rede local.</p>
+<p>Não é necessário criar uma conta, cadastrar um e-mail ou definir uma senha.</p>
+
+<h2>2. Dados utilizados</h2>
+<p>Durante a utilização, o aplicativo pode processar:</p>
+<ul>
+<li>Nome informado pelo participante.</li>
+<li>Nome de um parceiro, quando aplicável.</li>
+<li>Identificador aleatório gerado pelo navegador para associar os votos.</li>
+<li>Música selecionada e informações públicas relacionadas ao vídeo.</li>
+<li>Notas atribuídas às apresentações e reações enviadas pelos participantes.</li>
+</ul>
+<p>O nome informado e o identificador podem permanecer salvos no armazenamento local do navegador (localStorage).</p>
+
+<h2>3. Armazenamento</h2>
+<p>O aplicativo utiliza armazenamento temporário em memória para administrar a fila, a apresentação em andamento e a votação.</p>
+<p>Algumas informações são gravadas localmente no computador que executa o aplicativo, em um arquivo chamado dados.json, incluindo:</p>
+<ul>
+<li>Canais aprovados para pesquisa musical.</li>
+<li>Vídeos vetados.</li>
+<li>Músicas favoritas.</li>
+<li>Configurações de curadoria.</li>
+<li>Resultados e informações do ranking.</li>
+</ul>
+<p>Essas informações ficam sob responsabilidade do organizador que executa o aplicativo. Nomes, músicas e resultados podem ser exibidos aos demais participantes.</p>
+
+<h2>4. Serviços externos</h2>
+<p>O aplicativo utiliza serviços e recursos de terceiros:</p>
+<ul>
+<li><strong>YouTube Data API:</strong> pesquisa de vídeos, canais e informações relacionadas às músicas.</li>
+<li><strong>YouTube IFrame Player API:</strong> reprodução por meio do player incorporado do YouTube.</li>
+<li><strong>YouTube oEmbed:</strong> obtenção de informações públicas de vídeos.</li>
+<li><strong>cdnjs:</strong> disponibilização da biblioteca utilizada para gerar o QR Code.</li>
+</ul>
+<p>Esses serviços podem tratar informações conforme suas próprias políticas e condições de uso.</p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a></p>
+<p><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termos de Serviço do YouTube</a></p>
+
+<h2>5. Uso do microfone</h2>
+<p>O monitoramento de voz é opcional.</p>
+<p>Quando ativado, o navegador solicita autorização para acessar o microfone. O áudio é processado localmente para encaminhar a voz às caixas de som.</p>
+<p>O código atual do aplicativo não implementa gravação ou envio desse áudio ao servidor do aplicativo.</p>
+<p>O participante pode desativar o recurso e revogar a autorização nas configurações do navegador.</p>
+
+<h2>6. Compartilhamento e visibilidade</h2>
+<p>O aplicativo funciona em uma rede local. As informações necessárias para organizar a atividade são disponibilizadas aos dispositivos conectados.</p>
+<p>Nomes na fila, músicas e resultados do ranking podem ser visualizados pelos participantes.</p>
+<p>O aplicativo não possui sistema de contas individuais ou autenticação que comprove a identidade dos participantes.</p>
+
+<h2>7. Retenção e exclusão</h2>
+<p>As informações mantidas em memória são utilizadas durante a execução do aplicativo.</p>
+<p>As informações gravadas em dados.json podem permanecer no computador do organizador até serem apagadas ou alteradas por ele.</p>
+<p>O participante pode apagar o nome e o identificador armazenados no navegador limpando os dados locais do site.</p>
+<p>Para solicitar esclarecimentos ou exclusão de informações persistidas pelo organizador, entre em contato pelo endereço indicado nesta política.</p>
+
+<h2>8. Segurança</h2>
+<p>O aplicativo foi desenvolvido para utilização em atividades presenciais e redes locais.</p>
+<p>O organizador deve manter o computador e a rede protegidos e evitar o compartilhamento público dos arquivos internos.</p>
+<p>Como não existe autenticação individual, não é possível garantir que os nomes informados correspondam à identidade real dos participantes.</p>
+
+<h2>9. Alterações nesta política</h2>
+<p>Esta política poderá ser atualizada para refletir mudanças no funcionamento do aplicativo, nos dados utilizados ou nos serviços integrados.</p>
+<p>A versão atualizada será publicada nesta página.</p>
+
+<h2>10. Contato</h2>
+<p><strong>Desenvolvedor independente:</strong> Alexandre Aquino de Melo</p>
+<p><strong>E-mail:</strong> <a href="mailto:alechurch1@gmail.com">alechurch1@gmail.com</a></p>
+
+<hr>
+<p class="muted">Este aplicativo é um projeto independente e não representa oficialmente o YouTube, o Google ou qualquer outra organização.</p>
+</article>
+
+<footer>Aplicativo de Música · Projeto independente</footer>
+</main>
+</body>
+</html>
+
